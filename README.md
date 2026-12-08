@@ -32,31 +32,32 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.91.1](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.1)**, released December 5, 2026.
+**Latest: [v1.91.3](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.3)**, released December 8, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1DevTool-1-91-1-mac-arm64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.1/1DevTool-1-91-1-mac-arm64.dmg) | 163 MB |
-| macOS, Intel | [`1DevTool-1-91-1-mac-x64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.1/1DevTool-1-91-1-mac-x64.dmg) | 170 MB |
-| Windows installer | [`1DevTool-1-91-1-windows-setup.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.1/1DevTool-1-91-1-windows-setup.exe) | 141 MB |
-| Windows, portable | [`1DevTool-1-91-1-windows.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.1/1DevTool-1-91-1-windows.exe) | 141 MB |
-| Linux, AppImage | [`1DevTool-1-91-1-linux.AppImage`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.1/1DevTool-1-91-1-linux.AppImage) | 161 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1DevTool-1-91-1-linux-amd64.deb`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.1/1DevTool-1-91-1-linux-amd64.deb) | 127 MB |
+| macOS, Apple silicon | [`1DevTool-1-91-3-mac-arm64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-mac-arm64.dmg) | 163 MB |
+| macOS, Intel | [`1DevTool-1-91-3-mac-x64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-mac-x64.dmg) | 170 MB |
+| Windows installer | [`1DevTool-1-91-3-windows-setup.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-windows-setup.exe) | 141 MB |
+| Windows, portable | [`1DevTool-1-91-3-windows.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-windows.exe) | 141 MB |
+| Linux, AppImage | [`1DevTool-1-91-3-linux.AppImage`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-linux.AppImage) | 161 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1DevTool-1-91-3-linux-amd64.deb`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-linux-amd64.deb) | 127 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, the `-setup.exe` installer is the one to use: the portable `.exe` is not in the update feed, so you download each new version yourself. On Debian or Ubuntu, use the `.deb`, which is also what you install to run 1DevTool as a headless server; use the AppImage on other distributions.
 Older versions are on the [Releases](https://github.com/stoicsoft/1devtool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.91.1
+## What's new in 1.91.3
 
-- **Mistral Vibe is a built-in agent.** It has its own card in Add Terminal, and 1DevTool knows when it is ready, resumes its sessions, offers its models and can hand it work.
-- **DeepSeek Harness as a delegate.** Send `dsh` tasks with `1devtool-agent run --to=dsh`, route goals to it, and use it for Draw, commit messages and Task AI.
-- **The MCP server is now `stoicsoft_1devtool`.** 1DevTool moves the entries it wrote in your agents' configs to the new name, backing up each file first. Settings → MCP can put them back under `onedevtool`.
-- **Minimize the Git client to the status bar.** A fetch keeps running in a chip that shows when it is done or has failed.
-- **Fixes:** no more closing after very long agent sessions; the Linux packages run on Ubuntu 22.04 and later, and the `.deb` starts on a clean Ubuntu 24.04; Windows no longer installs an older version as an update; OpenCode 2.x logins are detected in Accounts & Quota.
+- **OpenCode 2 terminals started with a model open again.** OpenCode 2's terminal no longer accepts a model on its command line, so a terminal launched with one (a chart seat, `1devtool-agent --terminal…
+- **Delegated work and 1DevTool's tools reach the right terminal on OpenCode 2.** Headless runs, delegation with `1devtool-agent` and Agent Team work on OpenCode 2, and the calls an OpenCode 2 terminal or run makes to 1DevTool's…
+- **OpenCode 2 sessions show in Resume, Agent Changes, usage and quota.** Sessions started with OpenCode 2 now appear in Resume, Conversation and Agent Changes, and their turns count toward usage and the OpenCode quota in…
+- **OpenCode installed only as `opencode2` is found.** When there is no `opencode` command, terminals, delegation and Add account use `opencode2`, the name OpenCode 2's npm package installs.
+- **OpenCode 2's version and model read correctly.** Scan CLIs shows OpenCode `2.4.6` instead of `4.6`, and an OpenCode 2 terminal's tab shows the model it is running.
+- **Run terminals on two Codex accounts side by side.** A saved Codex account that is not this computer's own Codex login now runs in its own folder, so its terminals work beside terminals on your other…
 
-[Full release notes](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.1)
+[Full release notes](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.3)
 <!-- /release:notes -->
 
 ## Features
