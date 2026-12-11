@@ -32,32 +32,29 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.91.3](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.3)**, released December 8, 2026.
+**Latest: [v1.91.4](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.4)**, released December 11, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1DevTool-1-91-3-mac-arm64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-mac-arm64.dmg) | 163 MB |
-| macOS, Intel | [`1DevTool-1-91-3-mac-x64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-mac-x64.dmg) | 170 MB |
-| Windows installer | [`1DevTool-1-91-3-windows-setup.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-windows-setup.exe) | 141 MB |
-| Windows, portable | [`1DevTool-1-91-3-windows.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-windows.exe) | 141 MB |
-| Linux, AppImage | [`1DevTool-1-91-3-linux.AppImage`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-linux.AppImage) | 161 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1DevTool-1-91-3-linux-amd64.deb`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.3/1DevTool-1-91-3-linux-amd64.deb) | 127 MB |
+| macOS, Apple silicon | [`1DevTool-1-91-4-mac-arm64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-mac-arm64.dmg) | 163 MB |
+| macOS, Intel | [`1DevTool-1-91-4-mac-x64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-mac-x64.dmg) | 170 MB |
+| Windows installer | [`1DevTool-1-91-4-windows-setup.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-windows-setup.exe) | 141 MB |
+| Windows, portable | [`1DevTool-1-91-4-windows.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-windows.exe) | 141 MB |
+| Linux, AppImage | [`1DevTool-1-91-4-linux.AppImage`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-linux.AppImage) | 161 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1DevTool-1-91-4-linux-amd64.deb`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-linux-amd64.deb) | 127 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, the `-setup.exe` installer is the one to use: the portable `.exe` is not in the update feed, so you download each new version yourself. On Debian or Ubuntu, use the `.deb`, which is also what you install to run 1DevTool as a headless server; use the AppImage on other distributions.
 Older versions are on the [Releases](https://github.com/stoicsoft/1devtool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.91.3
+## What's new in 1.91.4
 
-- **OpenCode 2 terminals started with a model open again.** OpenCode 2's terminal no longer accepts a model on its command line, so a terminal launched with one (a chart seat, `1devtool-agent --terminal…
-- **Delegated work and 1DevTool's tools reach the right terminal on OpenCode 2.** Headless runs, delegation with `1devtool-agent` and Agent Team work on OpenCode 2, and the calls an OpenCode 2 terminal or run makes to 1DevTool's…
-- **OpenCode 2 sessions show in Resume, Agent Changes, usage and quota.** Sessions started with OpenCode 2 now appear in Resume, Conversation and Agent Changes, and their turns count toward usage and the OpenCode quota in…
-- **OpenCode installed only as `opencode2` is found.** When there is no `opencode` command, terminals, delegation and Add account use `opencode2`, the name OpenCode 2's npm package installs.
-- **OpenCode 2's version and model read correctly.** Scan CLIs shows OpenCode `2.4.6` instead of `4.6`, and an OpenCode 2 terminal's tab shows the model it is running.
-- **Run terminals on two Codex accounts side by side.** A saved Codex account that is not this computer's own Codex login now runs in its own folder, so its terminals work beside terminals on your other…
+- **The pause notice says whose pause it was.** When 1DevTool itself was busy on a computer that was not short of CPU, the 1DevTool paused notice now says so instead of listing the busiest other…
+- **Fixed 1DevTool freezing for several seconds at a time, followed by a "1DevTool paused" notice, on computers with a large OpenCode 2 history.** Since 1.91.3 the OpenCode quota check in Accounts & Quota read every stored OpenCode 2 message, tool output included, about once a minute.
+- **Fixed 1DevTool pausing and using a lot of memory while it counted OpenCode usage.** The usage scan loaded every OpenCode 2 message in full.
 
-[Full release notes](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.3)
+[Full release notes](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.4)
 <!-- /release:notes -->
 
 ## Features
