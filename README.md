@@ -32,29 +32,32 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.91.4](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.4)**, released December 11, 2026.
+**Latest: [v1.91.6](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.6)**, released December 12, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1DevTool-1-91-4-mac-arm64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-mac-arm64.dmg) | 163 MB |
-| macOS, Intel | [`1DevTool-1-91-4-mac-x64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-mac-x64.dmg) | 170 MB |
-| Windows installer | [`1DevTool-1-91-4-windows-setup.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-windows-setup.exe) | 141 MB |
-| Windows, portable | [`1DevTool-1-91-4-windows.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-windows.exe) | 141 MB |
-| Linux, AppImage | [`1DevTool-1-91-4-linux.AppImage`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-linux.AppImage) | 161 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1DevTool-1-91-4-linux-amd64.deb`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.4/1DevTool-1-91-4-linux-amd64.deb) | 127 MB |
+| macOS, Apple silicon | [`1DevTool-1-91-6-mac-arm64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.6/1DevTool-1-91-6-mac-arm64.dmg) | 163 MB |
+| macOS, Intel | [`1DevTool-1-91-6-mac-x64.dmg`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.6/1DevTool-1-91-6-mac-x64.dmg) | 170 MB |
+| Windows installer | [`1DevTool-1-91-6-windows-setup.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.6/1DevTool-1-91-6-windows-setup.exe) | 141 MB |
+| Windows, portable | [`1DevTool-1-91-6-windows.exe`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.6/1DevTool-1-91-6-windows.exe) | 141 MB |
+| Linux, AppImage | [`1DevTool-1-91-6-linux.AppImage`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.6/1DevTool-1-91-6-linux.AppImage) | 161 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1DevTool-1-91-6-linux-amd64.deb`](https://github.com/stoicsoft/1devtool-releases/releases/download/v1.91.6/1DevTool-1-91-6-linux-amd64.deb) | 127 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, the `-setup.exe` installer is the one to use: the portable `.exe` is not in the update feed, so you download each new version yourself. On Debian or Ubuntu, use the `.deb`, which is also what you install to run 1DevTool as a headless server; use the AppImage on other distributions.
 Older versions are on the [Releases](https://github.com/stoicsoft/1devtool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.91.4
+## What's new in 1.91.6
 
-- **The pause notice says whose pause it was.** When 1DevTool itself was busy on a computer that was not short of CPU, the 1DevTool paused notice now says so instead of listing the busiest other…
-- **Fixed 1DevTool freezing for several seconds at a time, followed by a "1DevTool paused" notice, on computers with a large OpenCode 2 history.** Since 1.91.3 the OpenCode quota check in Accounts & Quota read every stored OpenCode 2 message, tool output included, about once a minute.
-- **Fixed 1DevTool pausing and using a lot of memory while it counted OpenCode usage.** The usage scan loaded every OpenCode 2 message in full.
+- **Codex can run full-screen, with its whole status line.** A Codex terminal started with `-c 'tui.alternate_screen="always"'` (or `"auto"`) now runs on Codex's full screen, so a status line of several rows…
+- **Tools → MCP says why a group of tools is unavailable.** A group that agents cannot use now reads Unavailable with the reason, such as the HTTP client being off in Settings → Extensions, and a Turn on HTTP…
+- **Fixed reader Mode on a Codex terminal reading "Terminal screen" instead of the conversation.** After you resumed a conversation from Codex's `/resume` list rather than typing `codex resume`, the terminal was never linked to it, so Reader Mode…
+- **Fixed reader Mode showing Codex's input box and footer as part of the conversation.** When Reader Mode read a Codex terminal's screen, the Prompts rail listed an `Ask Codex to do anything` turn nobody sent, lines such as `1 background…
+- **Fixed codex terminals started with an account opening full-screen with one screen to scroll.** A Codex terminal started with an account from Add Terminal or Accounts & Quota skipped the setting that keeps Codex in 1DevTool's scrolling view.
+- **Fixed a Codex terminal launched as `command codex …` counting as a Custom AI Agent.** Add Terminal showed no Account row, the terminal was never linked to its session and Agent Changes did not credit Codex.
 
-[Full release notes](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.4)
+[Full release notes](https://github.com/stoicsoft/1devtool-releases/releases/tag/v1.91.6)
 <!-- /release:notes -->
 
 ## Features
